@@ -1,0 +1,35 @@
+KMS Immobilienverwaltung – Website
+==================================
+
+Inhalt
+------
+index.html    Die komplette Website (Texte, Logo und Bilder sind enthalten)
+anfrage.php   Verschickt das Anfrageformular als E-Mail an info@kms.koeln
+
+
+Hochladen bei Strato
+--------------------
+1. Im Strato-Kundenlogin unter "Hosting" oder "Webspace" die Zugangsdaten für SFTP
+   nachsehen (alternativ den Strato-Webspace-Explorer im Browser nutzen).
+2. Beide Dateien (index.html und anfrage.php) in das Hauptverzeichnis der Domain
+   kms.koeln hochladen. Eine vorhandene alte index.html wird dabei ersetzt.
+3. Im Strato-Kundenlogin für kms.koeln SSL aktivieren und "HTTPS erzwingen" einschalten.
+4. https://kms.koeln im Browser öffnen und prüfen.
+
+Die Domain muss im Strato-Paket auf diesen Webspace zeigen. PHP ist bei Strato
+standardmäßig aktiv.
+
+
+Anfrageformular testen (wichtig)
+--------------------------------
+Nach dem Hochladen einmal eine Testanfrage über die Website abschicken.
+- Es muss "Danke. Ihre Anfrage ist eingegangen." erscheinen.
+- Die E-Mail muss bei info@kms.koeln ankommen (auch im Spam-Ordner nachsehen).
+- Mit "Antworten" geht die Antwort direkt an die E-Mail-Adresse der anfragenden Person.
+
+Kommt keine E-Mail an: In anfrage.php ganz oben steht der Absender ($ABSENDER).
+Er muss ein Postfach sein, das bei Strato für kms.koeln eingerichtet ist.
+Falls nötig dort eine andere vorhandene Adresse eintragen.
+
+Schlägt der Versand fehl, zeigt die Website automatisch einen Hinweis an, die Anfrage
+per E-Mail oder Telefon zu schicken. Es geht also keine Anfrage still verloren.
